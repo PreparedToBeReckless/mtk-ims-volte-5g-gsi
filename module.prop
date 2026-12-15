@@ -1,0 +1,6 @@
+id=mtk-ims-aosp16
+name=MediaTek IMS + VoLTE + 5G (vegas)
+version=2.1-action
+versionCode=8
+author=Reckless
+description=Systemless MediaTek IMS, SELinux rules, VoLTE registration, and Magisk Action button for 5G/NR + IMS kick on AOSP 16/17 GSIs
